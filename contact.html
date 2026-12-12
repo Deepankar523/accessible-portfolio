@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Alimineti Deepankar Reddy by email, phone, LinkedIn or GitHub.">
+  <title>Contact | Alimineti Deepankar Reddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Main navigation">
+      <button id="menu-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-pressed="false">Dark mode</button>
+    </nav>
+  </header>
+
+
+  <main id="main">
+    <h1>Contact</h1>
+    <p>I'm based in Bengaluru, India, and open to relocating for internships.</p>
+
+    <section aria-labelledby="details-heading">
+      <h2 id="details-heading">Contact details</h2>
+      <ul>
+        <li>Email: <a href="mailto:adeepankarreddy@gmail.com">adeepankarreddy@gmail.com</a></li>
+        <li>Phone: <a href="tel:+919652562171">+91 96525 62171</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/alimineti-deepankar-reddy-40b441377" target="_blank" rel="noopener noreferrer">Alimineti Deepankar Reddy<span class="visually-hidden"> on LinkedIn (opens in a new tab)</span></a></li>
+        <li>GitHub: <a href="https://github.com/Deepankar523" target="_blank" rel="noopener noreferrer">Deepankar523<span class="visually-hidden"> on GitHub (opens in a new tab)</span></a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Send a message</h2>
+      <p>Fill in the form below to send me a message.</p>
+      <form id="contact-form" novalidate>
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+          <span class="error" id="name-error" role="alert"></span>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+          <span class="error" id="email-error" role="alert"></span>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <span class="error" id="message-error" role="alert"></span>
+        </div>
+        <button type="submit">Send message</button>
+        <p id="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alimineti Deepankar Reddy</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

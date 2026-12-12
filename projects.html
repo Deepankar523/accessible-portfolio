@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects by Alimineti Deepankar Reddy: banking database, AI news analysis, churn prediction and an accessible portfolio site.">
+  <title>Projects | Alimineti Deepankar Reddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Main navigation">
+      <button id="menu-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-pressed="false">Dark mode</button>
+    </nav>
+  </header>
+
+
+  <main id="main">
+    <h1>Projects</h1>
+
+    <article aria-labelledby="p1">
+      <h2 id="p1">Accessible Portfolio Website</h2>
+      <p><strong>HTML, CSS, JavaScript</strong></p>
+      <p>This site. It uses semantic HTML and landmarks, a skip link, full keyboard navigation, visible focus styles, a dark mode toggle, accessible form validation with ARIA, and colors that meet WCAG contrast ratios. Tested with Lighthouse and axe DevTools.</p>
+      <p><a href="https://github.com/Deepankar523" target="_blank" rel="noopener noreferrer">View my GitHub profile<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+    </article>
+
+    <article aria-labelledby="p2">
+      <h2 id="p2">Banking Database Management System</h2>
+      <p><strong>Python, SQL, MySQL. Team project with 4 members.</strong></p>
+      <p>Designed and implemented a normalised 3NF schema across five banking entities (Users, Accounts, Transactions, Fixed Deposits, Loans) with full referential integrity. The MySQL database holds 184 users, 178 accounts, 2,222 transactions, 10 fixed deposits and 50 loans.</p>
+      <p>I wrote SQL for multi-table JOINs, atomic balance updates and admin-level transaction summaries, and built CIBIL credit scoring and EMI calculation modules in Python.</p>
+    </article>
+
+    <article aria-labelledby="p3">
+      <h2 id="p3">AI News Intelligence System</h2>
+      <p><strong>Python, Gemini API, Streamlit</strong></p>
+      <p>An end-to-end AI pipeline that scores sentiment, extracts keywords and writes summaries of news articles, using prompts I designed and iterated for the Google Gemini API. It runs in a modular Streamlit web interface and reduces news review time to seconds.</p>
+    </article>
+
+    <article aria-labelledby="p4">
+      <h2 id="p4">Customer Churn Prediction and Credit Risk App</h2>
+      <p><strong>Python, scikit-learn, Pandas, Streamlit</strong></p>
+      <p>Trained Logistic Regression and Random Forest classifiers (about 85% accuracy) and compared them using Precision, Recall, F1 and ROC-AUC to pick the production model. Deployed as a live Streamlit risk-scoring app.</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alimineti Deepankar Reddy</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
